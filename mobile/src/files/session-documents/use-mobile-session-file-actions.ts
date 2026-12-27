@@ -59,7 +59,7 @@ export function useMobileSessionFileActions(
     setChatFile(null)
   }
   const canReturnToChat = Boolean(chat && onFile)
-  const itemReturn = useItemChatReturn(scope, chat && onFile ? chat : null)
+  const itemReturn = useItemChatReturn(scope, chat && onFile ? chat : null, setChatFile)
   // Returning to a tab keeps all drafts. Only leaving the workspace needs the exit guard.
   const handleBack = () => {
     if (chat && onFile) {
